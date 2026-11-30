@@ -1,2 +1,4 @@
-data/
+data/raw/
+data/processed/tiles/
+__pycache__/
 .vscode/

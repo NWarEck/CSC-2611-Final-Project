@@ -8,7 +8,9 @@ MOSAIC_PATH = ROOT / "data/raw/Mars_Viking_MDIM21_Mosaic_global_232m.tif"
 
 TILES_DIR = ROOT / "data/processed/tiles"
 
-MANIFEST_PATH = ROOT / "data/processed/manifest.csv"
+LABELS_PATH = ROOT / "data/processed/labels.csv"
+
+MAX_BLANK = 0.5
 
 TILE_DEG = 1.0
 
